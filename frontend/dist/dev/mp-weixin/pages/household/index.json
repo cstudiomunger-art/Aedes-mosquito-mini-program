@@ -1,0 +1,11 @@
+{
+  "navigationBarTitleText": "家庭防线",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "sop-task-card": "../../components/SopTaskCard/SopTaskCard",
+    "page-header": "../../components/PageHeader/PageHeader",
+    "skeleton": "../../components/Skeleton/Skeleton",
+    "error-state": "../../components/ErrorState/ErrorState",
+    "empty-state": "../../components/EmptyState/EmptyState"
+  }
+}

@@ -1,0 +1,507 @@
+/**
+ * 全局SCSS样式变量
+ * Global SCSS Style Variables
+ */
+/* ==================== 引入新主题系统 Import New Theme System ==================== */
+/**
+ * 主题系统 - 全局SCSS变量
+ * Theme System - Global SCSS Variables
+ */
+/* ==================== 色彩系统 Color Palette ==================== */
+/* 主色调 - 绿色系列 Primary Green Colors */
+/* 辅助绿色 Secondary Green Colors */
+/* 功能色 Functional Colors */
+/* 状态徽章颜色 Status Badge Colors */
+/* 中性色 Neutral Colors */
+/* 渐变色方案 Gradient Colors */
+/* ==================== 字体系统 Typography ==================== */
+/* 字体大小 Font Sizes (使用rpx单位适配不同屏幕) */
+/* 字重 Font Weights */
+/* 行高 Line Heights */
+/* ==================== 间距系统 Spacing System ==================== */
+/* 基础间距单位 (8px基准) Base Spacing Units */
+/* 组件内边距 Component Padding */
+/* ==================== 圆角系统 Border Radius ==================== */
+/* ==================== 阴影与效果 Shadows & Effects ==================== */
+/* 阴影层级 Shadow Levels */
+/* 特殊阴影 Special Shadows */
+/* ==================== 其他常用变量 Other Common Variables ==================== */
+/* 过渡动画时长 Transition Duration */
+/* 最小可点击区域 Minimum Touch Target */
+/* Z-index层级 Z-index Levels */
+/**
+ * 全局SCSS样式变量
+ * Global SCSS Style Variables
+ */
+/* ==================== 引入新主题系统 Import New Theme System ==================== */
+/**
+ * 主题系统 - 混合样式片段
+ * Theme System - SCSS Mixins
+ */
+/* ==================== 布局混合 Layout Mixins ==================== */
+/**
+ * Flexbox居中布局
+ * @param {string} $direction - flex方向 (row | column)
+ */
+/**
+ * Flexbox两端对齐布局
+ */
+/**
+ * Flexbox起始对齐布局
+ */
+/* ==================== 文字混合 Typography Mixins ==================== */
+/**
+ * 文字省略号
+ * @param {number} $lines - 行数，默认1行
+ */
+/**
+ * 标题样式
+ * @param {string} $size - 标题大小 (h1 | h2 | h3)
+ */
+/* ==================== 卡片混合 Card Mixins ==================== */
+/**
+ * 基础卡片样式
+ * @param {string} $radius - 圆角大小
+ * @param {string} $shadow - 阴影样式
+ */
+/**
+ * 渐变卡片样式
+ */
+/* ==================== 按钮混合 Button Mixins ==================== */
+/**
+ * 主要按钮样式
+ */
+/**
+ * 次要按钮样式
+ */
+/**
+ * 按钮基础样式（可自定义颜色）
+ * @param {color} $bg-color - 背景色
+ * @param {color} $text-color - 文字颜色
+ */
+/* ==================== 页面头部混合 Header Mixins ==================== */
+/**
+ * 绿色渐变头部
+ */
+/* ==================== 状态徽章混合 Badge Mixins ==================== */
+/**
+ * 状态徽章基础样式
+ * @param {color} $bg-color - 背景色
+ * @param {color} $text-color - 文字颜色
+ */
+/* ==================== 动画混合 Animation Mixins ==================== */
+/**
+ * 淡入动画
+ * @param {string} $duration - 动画时长
+ * @param {string} $delay - 延迟时间
+ */
+@keyframes fadeIn-f97f9319 {
+from {
+    opacity: 0;
+}
+to {
+    opacity: 1;
+}
+}
+/**
+ * 上滑淡入动画
+ * @param {string} $duration - 动画时长
+ * @param {string} $delay - 延迟时间
+ */
+@keyframes slideUpFadeIn-f97f9319 {
+from {
+    opacity: 0;
+    transform: translateY(20rpx);
+}
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+}
+/**
+ * 缩放动画
+ */
+/**
+ * 旋转加载动画
+ */
+@keyframes spin-f97f9319 {
+from {
+    transform: rotate(0deg);
+}
+to {
+    transform: rotate(360deg);
+}
+}
+/**
+ * 性能优化：启用硬件加速
+ * 用于需要频繁动画的元素
+ */
+/**
+ * 性能优化：优化重绘
+ * 用于减少重绘和重排
+ */
+/* ==================== 响应式混合 Responsive Mixins ==================== */
+/**
+ * 安全区域适配
+ * @param {string} $position - 位置 (top | bottom | left | right)
+ * @param {string} $property - CSS属性 (padding | margin)
+ */
+/**
+ * 状态栏高度适配
+ * @param {number} $extra - 额外高度（rpx）
+ */
+/**
+ * 底部安全区域适配（用于固定在底部的元素）
+ * @param {number} $base-height - 基础高度（rpx）
+ */
+/**
+ * 小屏设备适配
+ * 在屏幕宽度小于375px时应用样式
+ */
+/**
+ * 大屏设备适配
+ * 在屏幕宽度大于414px时应用样式
+ */
+/**
+ * 平板设备适配
+ * 在屏幕宽度大于768px时应用样式
+ */
+/**
+ * 响应式字体大小
+ * 根据屏幕尺寸自动调整字体大小
+ * @param {number} $base-size - 基础字体大小（rpx）
+ * @param {number} $small-ratio - 小屏缩放比例
+ * @param {number} $large-ratio - 大屏缩放比例
+ */
+/**
+ * 响应式间距
+ * 根据屏幕尺寸自动调整间距
+ * @param {string} $property - CSS属性（padding | margin）
+ * @param {number} $base-spacing - 基础间距（rpx）
+ * @param {number} $small-ratio - 小屏缩放比例
+ * @param {number} $large-ratio - 大屏缩放比例
+ */
+/**
+ * 响应式网格
+ * 根据屏幕尺寸自动调整网格列数
+ * @param {number} $columns - 默认列数
+ * @param {number} $small-columns - 小屏列数
+ * @param {number} $large-columns - 大屏列数
+ */
+/* ==================== 工具混合 Utility Mixins ==================== */
+/**
+ * 清除浮动
+ */
+/**
+ * 隐藏滚动条
+ */
+/**
+ * 绝对居中定位
+ */
+/**
+ * 覆盖整个父元素
+ */
+/**
+ * 图片适配容器
+ * @param {string} $fit - 适配方式 (cover | contain)
+ */
+/**
+ * 全局SCSS样式变量
+ * Global SCSS Style Variables
+ */
+/* ==================== 引入新主题系统 Import New Theme System ==================== */
+/* ==================== 原有uni-app变量（保持向后兼容）Legacy uni-app Variables ==================== */
+/* 颜色变量 - 映射到新主题系统 Color Variables - Mapped to New Theme */
+/* 文字颜色 Text Colors */
+/* 背景颜色 Background Colors */
+/* 边框颜色 Border Colors */
+/* 字体大小 Font Sizes */
+/* 间距 Spacing */
+/* 圆角 Border Radius */
+/* 阴影 Shadows */
+.profile-page.data-v-f97f9319 {
+  min-height: 100vh;
+  background-color: #F5F5F5;
+}
+
+/* 页面头部区域 */
+.profile-header.data-v-f97f9319 {
+  background: linear-gradient(135deg, #66BB6A 0%, #81C784 100%);
+  padding: 32rpx;
+}
+@media (max-width: 375px) {
+.profile-header.data-v-f97f9319 {
+    padding: calc(32rpx * 0.85);
+}
+}
+@media (min-width: 768px) {
+.profile-header.data-v-f97f9319 {
+    padding: calc(32rpx * 1.2);
+}
+}
+.profile-header.data-v-f97f9319 {
+  padding-top: calc(var(--status-bar-height, 20px) + 32rpx);
+  padding-bottom: 48rpx;
+}
+@media (max-width: 375px) {
+.profile-header.data-v-f97f9319 {
+    padding-bottom: calc(48rpx * 0.85);
+}
+}
+@media (min-width: 768px) {
+.profile-header.data-v-f97f9319 {
+    padding-bottom: calc(48rpx * 1.2);
+}
+}
+.profile-header.data-v-f97f9319 {
+  position: relative;
+  overflow: hidden;
+}
+@media (max-width: 375px) {
+.profile-header.data-v-f97f9319 {
+    padding-top: calc(var(--status-bar-height, 20px) + 24rpx);
+}
+}
+.profile-header.data-v-f97f9319 {
+  /* 装饰性背景图案 */
+}
+.profile-header .header-decoration.data-v-f97f9319 {
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 400rpx;
+  height: 400rpx;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.profile-header .header-decoration-2.data-v-f97f9319 {
+  position: absolute;
+  bottom: -30%;
+  left: -15%;
+  width: 300rpx;
+  height: 300rpx;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.profile-header.data-v-f97f9319 {
+  /* 用户信息区域 */
+}
+.profile-header .user-info.data-v-f97f9319 {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  z-index: 1;
+}
+.profile-header .user-info .avatar-wrapper.data-v-f97f9319 {
+  width: 140rpx;
+  height: 140rpx;
+  border-radius: 50%;
+  background: #FFFFFF;
+  padding: 8rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.15);
+  margin-right: 24rpx;
+}
+@media (max-width: 375px) {
+.profile-header .user-info .avatar-wrapper.data-v-f97f9319 {
+    margin-right: calc(24rpx * 0.85);
+}
+}
+@media (min-width: 768px) {
+.profile-header .user-info .avatar-wrapper.data-v-f97f9319 {
+    margin-right: calc(24rpx * 1.2);
+}
+}
+@media (max-width: 375px) {
+.profile-header .user-info .avatar-wrapper.data-v-f97f9319 {
+    width: 120rpx;
+    height: 120rpx;
+}
+}
+@media (min-width: 768px) {
+.profile-header .user-info .avatar-wrapper.data-v-f97f9319 {
+    width: 160rpx;
+    height: 160rpx;
+}
+}
+.profile-header .user-info .avatar-wrapper .user-avatar.data-v-f97f9319 {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: #E8F5E9;
+}
+.profile-header .user-info .user-details.data-v-f97f9319 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8rpx;
+}
+.profile-header .user-info .user-details .user-name.data-v-f97f9319 {
+  font-size: 40rpx;
+}
+@media (max-width: 375px) {
+.profile-header .user-info .user-details .user-name.data-v-f97f9319 {
+    font-size: calc(40rpx * 0.85);
+}
+}
+@media (min-width: 768px) {
+.profile-header .user-info .user-details .user-name.data-v-f97f9319 {
+    font-size: calc(40rpx * 1.15);
+}
+}
+.profile-header .user-info .user-details .user-name.data-v-f97f9319 {
+  font-weight: 700;
+  color: #FFFFFF;
+}
+.profile-header .user-info .user-details .user-status.data-v-f97f9319 {
+  font-size: 28rpx;
+}
+@media (max-width: 375px) {
+.profile-header .user-info .user-details .user-status.data-v-f97f9319 {
+    font-size: calc(28rpx * 0.9);
+}
+}
+@media (min-width: 768px) {
+.profile-header .user-info .user-details .user-status.data-v-f97f9319 {
+    font-size: calc(28rpx * 1.1);
+}
+}
+.profile-header .user-info .user-details .user-status.data-v-f97f9319 {
+  color: rgba(255, 255, 255, 0.9);
+}
+.profile-header.data-v-f97f9319 {
+  /* 装饰性插图 */
+}
+.profile-header .header-illustration.data-v-f97f9319 {
+  position: absolute;
+  bottom: 24rpx;
+  right: 24rpx;
+  z-index: 1;
+}
+.profile-header .header-illustration .illustration-emoji.data-v-f97f9319 {
+  font-size: 120rpx;
+  opacity: 0.3;
+  filter: drop-shadow(0 4rpx 8rpx rgba(0, 0, 0, 0.1));
+}
+
+/* 数据统计卡片区域 */
+.stats-section.data-v-f97f9319 {
+  margin-top: -32rpx;
+  padding: 0 24rpx;
+}
+@media (max-width: 375px) {
+.stats-section.data-v-f97f9319 {
+    padding: calc(0 24rpx * 0.85);
+}
+}
+@media (min-width: 768px) {
+.stats-section.data-v-f97f9319 {
+    padding: calc(0 24rpx * 1.2);
+}
+}
+.stats-section.data-v-f97f9319 {
+  position: relative;
+  z-index: 2;
+}
+.stats-section .stats-cards.data-v-f97f9319 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16rpx;
+}
+@media (max-width: 375px) {
+.stats-section .stats-cards.data-v-f97f9319 {
+    gap: calc(16rpx * 0.85);
+}
+}
+@media (min-width: 768px) {
+.stats-section .stats-cards.data-v-f97f9319 {
+    gap: calc(16rpx * 1.2);
+}
+}
+.stats-section .stats-cards .stat-card.data-v-f97f9319 {
+  background: #FFFFFF;
+  border-radius: 16rpx;
+  padding: 32rpx 24rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8rpx;
+  transition: all 0.3s ease;
+}
+.stats-section .stats-cards .stat-card.data-v-f97f9319:active {
+  transform: scale(0.96);
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.08);
+}
+.stats-section .stats-cards .stat-card .stat-icon.data-v-f97f9319 {
+  font-size: 64rpx;
+  line-height: 1;
+}
+.stats-section .stats-cards .stat-card .stat-value.data-v-f97f9319 {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #7CB342;
+  line-height: 1;
+}
+.stats-section .stats-cards .stat-card .stat-label.data-v-f97f9319 {
+  font-size: 24rpx;
+  color: #757575;
+}
+
+/* 功能列表区域 */
+.function-section.data-v-f97f9319 {
+  margin-top: 24rpx;
+}
+@media (max-width: 375px) {
+.function-section.data-v-f97f9319 {
+    margin-top: calc(24rpx * 0.85);
+}
+}
+@media (min-width: 768px) {
+.function-section.data-v-f97f9319 {
+    margin-top: calc(24rpx * 1.2);
+}
+}
+.function-section.data-v-f97f9319 {
+  padding: 0 24rpx;
+  padding-bottom: calc(144rpx + env(safe-area-inset-bottom));
+}
+.function-section .function-item.data-v-f97f9319 {
+  background: #FFFFFF;
+  border-radius: 16rpx;
+  padding: 32rpx 24rpx;
+  margin-bottom: 16rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+}
+.function-section .function-item.data-v-f97f9319:active {
+  transform: scale(0.98);
+  background: #E8F5E9;
+}
+.function-section .function-item .function-left.data-v-f97f9319 {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 24rpx;
+}
+.function-section .function-item .function-left .function-icon.data-v-f97f9319 {
+  font-size: 48rpx;
+  line-height: 1;
+}
+.function-section .function-item .function-left .function-title.data-v-f97f9319 {
+  font-size: 28rpx;
+  color: #212121;
+  font-weight: 500;
+}
+.function-section .function-item .function-arrow.data-v-f97f9319 {
+  font-size: 56rpx;
+  color: #BDBDBD;
+  line-height: 1;
+  font-weight: 300;
+}

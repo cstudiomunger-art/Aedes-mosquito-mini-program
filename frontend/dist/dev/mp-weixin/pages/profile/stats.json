@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "数据统计",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "page-header": "../../components/PageHeader/PageHeader"
+  }
+}

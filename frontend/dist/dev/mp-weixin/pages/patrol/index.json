@@ -1,0 +1,11 @@
+{
+  "navigationBarTitleText": "社区巡逻队",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "page-header": "../../components/PageHeader/PageHeader",
+    "skeleton": "../../components/Skeleton/Skeleton",
+    "error-state": "../../components/ErrorState/ErrorState",
+    "empty-state": "../../components/EmptyState/EmptyState",
+    "status-badge": "../../components/StatusBadge/StatusBadge"
+  }
+}

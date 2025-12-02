@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "我的成就",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "page-header": "../../components/PageHeader/PageHeader"
+  }
+}

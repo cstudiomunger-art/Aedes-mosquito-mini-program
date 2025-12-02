@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "展示台",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "empty-state": "../../components/EmptyState/EmptyState"
+  }
+}

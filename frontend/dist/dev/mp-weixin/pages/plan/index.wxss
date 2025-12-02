@@ -1,0 +1,513 @@
+/**
+ * 全局SCSS样式变量
+ * Global SCSS Style Variables
+ */
+/* ==================== 引入新主题系统 Import New Theme System ==================== */
+/**
+ * 主题系统 - 全局SCSS变量
+ * Theme System - Global SCSS Variables
+ */
+/* ==================== 色彩系统 Color Palette ==================== */
+/* 主色调 - 绿色系列 Primary Green Colors */
+/* 辅助绿色 Secondary Green Colors */
+/* 功能色 Functional Colors */
+/* 状态徽章颜色 Status Badge Colors */
+/* 中性色 Neutral Colors */
+/* 渐变色方案 Gradient Colors */
+/* ==================== 字体系统 Typography ==================== */
+/* 字体大小 Font Sizes (使用rpx单位适配不同屏幕) */
+/* 字重 Font Weights */
+/* 行高 Line Heights */
+/* ==================== 间距系统 Spacing System ==================== */
+/* 基础间距单位 (8px基准) Base Spacing Units */
+/* 组件内边距 Component Padding */
+/* ==================== 圆角系统 Border Radius ==================== */
+/* ==================== 阴影与效果 Shadows & Effects ==================== */
+/* 阴影层级 Shadow Levels */
+/* 特殊阴影 Special Shadows */
+/* ==================== 其他常用变量 Other Common Variables ==================== */
+/* 过渡动画时长 Transition Duration */
+/* 最小可点击区域 Minimum Touch Target */
+/* Z-index层级 Z-index Levels */
+/**
+ * 全局SCSS样式变量
+ * Global SCSS Style Variables
+ */
+/* ==================== 引入新主题系统 Import New Theme System ==================== */
+/**
+ * 主题系统 - 混合样式片段
+ * Theme System - SCSS Mixins
+ */
+/* ==================== 布局混合 Layout Mixins ==================== */
+/**
+ * Flexbox居中布局
+ * @param {string} $direction - flex方向 (row | column)
+ */
+/**
+ * Flexbox两端对齐布局
+ */
+/**
+ * Flexbox起始对齐布局
+ */
+/* ==================== 文字混合 Typography Mixins ==================== */
+/**
+ * 文字省略号
+ * @param {number} $lines - 行数，默认1行
+ */
+/**
+ * 标题样式
+ * @param {string} $size - 标题大小 (h1 | h2 | h3)
+ */
+/* ==================== 卡片混合 Card Mixins ==================== */
+/**
+ * 基础卡片样式
+ * @param {string} $radius - 圆角大小
+ * @param {string} $shadow - 阴影样式
+ */
+/**
+ * 渐变卡片样式
+ */
+/* ==================== 按钮混合 Button Mixins ==================== */
+/**
+ * 主要按钮样式
+ */
+/**
+ * 次要按钮样式
+ */
+/**
+ * 按钮基础样式（可自定义颜色）
+ * @param {color} $bg-color - 背景色
+ * @param {color} $text-color - 文字颜色
+ */
+/* ==================== 页面头部混合 Header Mixins ==================== */
+/**
+ * 绿色渐变头部
+ */
+/* ==================== 状态徽章混合 Badge Mixins ==================== */
+/**
+ * 状态徽章基础样式
+ * @param {color} $bg-color - 背景色
+ * @param {color} $text-color - 文字颜色
+ */
+/* ==================== 动画混合 Animation Mixins ==================== */
+/**
+ * 淡入动画
+ * @param {string} $duration - 动画时长
+ * @param {string} $delay - 延迟时间
+ */
+@keyframes fadeIn-43b58b1a {
+from {
+    opacity: 0;
+}
+to {
+    opacity: 1;
+}
+}
+/**
+ * 上滑淡入动画
+ * @param {string} $duration - 动画时长
+ * @param {string} $delay - 延迟时间
+ */
+@keyframes slideUpFadeIn-43b58b1a {
+from {
+    opacity: 0;
+    transform: translateY(20rpx);
+}
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+}
+/**
+ * 缩放动画
+ */
+/**
+ * 旋转加载动画
+ */
+@keyframes spin-43b58b1a {
+from {
+    transform: rotate(0deg);
+}
+to {
+    transform: rotate(360deg);
+}
+}
+/**
+ * 性能优化：启用硬件加速
+ * 用于需要频繁动画的元素
+ */
+/**
+ * 性能优化：优化重绘
+ * 用于减少重绘和重排
+ */
+/* ==================== 响应式混合 Responsive Mixins ==================== */
+/**
+ * 安全区域适配
+ * @param {string} $position - 位置 (top | bottom | left | right)
+ * @param {string} $property - CSS属性 (padding | margin)
+ */
+/**
+ * 状态栏高度适配
+ * @param {number} $extra - 额外高度（rpx）
+ */
+/**
+ * 底部安全区域适配（用于固定在底部的元素）
+ * @param {number} $base-height - 基础高度（rpx）
+ */
+/**
+ * 小屏设备适配
+ * 在屏幕宽度小于375px时应用样式
+ */
+/**
+ * 大屏设备适配
+ * 在屏幕宽度大于414px时应用样式
+ */
+/**
+ * 平板设备适配
+ * 在屏幕宽度大于768px时应用样式
+ */
+/**
+ * 响应式字体大小
+ * 根据屏幕尺寸自动调整字体大小
+ * @param {number} $base-size - 基础字体大小（rpx）
+ * @param {number} $small-ratio - 小屏缩放比例
+ * @param {number} $large-ratio - 大屏缩放比例
+ */
+/**
+ * 响应式间距
+ * 根据屏幕尺寸自动调整间距
+ * @param {string} $property - CSS属性（padding | margin）
+ * @param {number} $base-spacing - 基础间距（rpx）
+ * @param {number} $small-ratio - 小屏缩放比例
+ * @param {number} $large-ratio - 大屏缩放比例
+ */
+/**
+ * 响应式网格
+ * 根据屏幕尺寸自动调整网格列数
+ * @param {number} $columns - 默认列数
+ * @param {number} $small-columns - 小屏列数
+ * @param {number} $large-columns - 大屏列数
+ */
+/* ==================== 工具混合 Utility Mixins ==================== */
+/**
+ * 清除浮动
+ */
+/**
+ * 隐藏滚动条
+ */
+/**
+ * 绝对居中定位
+ */
+/**
+ * 覆盖整个父元素
+ */
+/**
+ * 图片适配容器
+ * @param {string} $fit - 适配方式 (cover | contain)
+ */
+/**
+ * 全局SCSS样式变量
+ * Global SCSS Style Variables
+ */
+/* ==================== 引入新主题系统 Import New Theme System ==================== */
+/* ==================== 原有uni-app变量（保持向后兼容）Legacy uni-app Variables ==================== */
+/* 颜色变量 - 映射到新主题系统 Color Variables - Mapped to New Theme */
+/* 文字颜色 Text Colors */
+/* 背景颜色 Background Colors */
+/* 边框颜色 Border Colors */
+/* 字体大小 Font Sizes */
+/* 间距 Spacing */
+/* 圆角 Border Radius */
+/* 阴影 Shadows */
+.container.data-v-43b58b1a {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #F5F5F5 0%, #FFFFFF 100%);
+  padding-bottom: calc(120rpx + env(safe-area-inset-bottom));
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+.container.page-loaded.data-v-43b58b1a {
+  opacity: 1;
+}
+
+/* 动画定义 */
+@keyframes fadeIn-43b58b1a {
+from {
+    opacity: 0;
+}
+to {
+    opacity: 1;
+}
+}
+@keyframes slideUp-43b58b1a {
+from {
+    opacity: 0;
+    transform: translateY(40rpx);
+}
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+}
+@keyframes fadeInUp-43b58b1a {
+from {
+    opacity: 0;
+    transform: translateY(30rpx);
+}
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+}
+@keyframes scaleIn-43b58b1a {
+from {
+    opacity: 0;
+    transform: scale(0.8);
+}
+to {
+    opacity: 1;
+    transform: scale(1);
+}
+}
+.fade-in.data-v-43b58b1a {
+  animation: fadeIn-43b58b1a 0.6s ease-out forwards;
+}
+.slide-up.data-v-43b58b1a {
+  animation: slideUp-43b58b1a 0.6s ease-out forwards;
+  opacity: 0;
+}
+.fade-in-up.data-v-43b58b1a {
+  animation: fadeInUp-43b58b1a 0.6s ease-out forwards;
+  opacity: 0;
+}
+.scale-in.data-v-43b58b1a {
+  animation: scaleIn-43b58b1a 0.5s ease-out forwards;
+  opacity: 0;
+}
+.top-header.data-v-43b58b1a {
+  background: linear-gradient(135deg, #66BB6A 0%, #81C784 100%);
+  padding: 32rpx;
+  padding-top: calc(var(--status-bar-height) + 32rpx);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4rpx 12rpx rgba(124, 179, 66, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+.top-header.data-v-43b58b1a::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 400rpx;
+  height: 400rpx;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.header-title.data-v-43b58b1a {
+  font-size: 48rpx;
+  font-weight: 700;
+  color: #212121;
+  line-height: 1.2;
+  color: #FFFFFF;
+  position: relative;
+  z-index: 1;
+}
+.header-actions.data-v-43b58b1a {
+  display: flex;
+  gap: 16rpx;
+  position: relative;
+  z-index: 1;
+}
+.action-icon.data-v-43b58b1a {
+  width: 50rpx;
+  height: 50rpx;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28rpx;
+  color: #FFFFFF;
+  transition: all 0.3s ease;
+}
+.action-icon.data-v-43b58b1a:active {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(0.95);
+}
+.badge-stats.data-v-43b58b1a {
+  display: flex;
+  padding: 32rpx;
+  gap: 24rpx;
+  background: #FFFFFF;
+  margin: 24rpx;
+  border-radius: 16rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.06);
+}
+.stat-item.data-v-43b58b1a {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8rpx;
+  padding: 16rpx;
+  border-radius: 12rpx;
+  background: linear-gradient(to bottom, #FFFFFF 0%, #F9FFF9 100%);
+  transition: all 0.3s ease;
+}
+.stat-item.data-v-43b58b1a:active {
+  transform: translateY(-2rpx);
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.1);
+}
+.stat-number.data-v-43b58b1a {
+  font-size: 48rpx;
+  font-weight: 700;
+  color: #212121;
+  line-height: 1.2;
+  color: #7CB342;
+}
+.stat-label.data-v-43b58b1a {
+  font-size: 24rpx;
+  color: #757575;
+}
+.badge-categories.data-v-43b58b1a {
+  display: flex;
+  padding: 0 24rpx;
+  gap: 16rpx;
+  margin-bottom: 24rpx;
+  overflow-x: auto;
+}
+.badge-categories.data-v-43b58b1a::-webkit-scrollbar {
+  display: none;
+}
+.category-tab.data-v-43b58b1a {
+  padding: 16rpx 32rpx;
+  border-radius: 24rpx;
+  background: #FFFFFF;
+  font-size: 28rpx;
+  color: #757575;
+  border: 2rpx solid transparent;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.category-tab.data-v-43b58b1a:active {
+  transform: scale(0.95);
+}
+.category-tab.active.data-v-43b58b1a {
+  background: linear-gradient(135deg, #7CB342 0%, #9CCC65 100%);
+  color: #FFFFFF;
+  border-color: #7CB342;
+  box-shadow: 0 4rpx 12rpx rgba(124, 179, 66, 0.3);
+  font-weight: 500;
+}
+.badge-list.data-v-43b58b1a {
+  padding: 0 24rpx;
+}
+.badge-item.data-v-43b58b1a {
+  background: #FFFFFF;
+  border-radius: 16rpx;
+  padding: 32rpx;
+  margin-bottom: 16rpx;
+  display: flex;
+  align-items: center;
+  gap: 24rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.06);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+.badge-item.data-v-43b58b1a::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(124, 179, 66, 0.1), transparent);
+  transition: left 0.5s;
+}
+.badge-item.data-v-43b58b1a:active::before {
+  left: 100%;
+}
+.badge-item.data-v-43b58b1a:active {
+  transform: translateY(-2rpx) scale(0.98);
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.1);
+}
+.badge-item.locked.data-v-43b58b1a {
+  opacity: 0.6;
+  filter: grayscale(0.3);
+}
+.badge-icon-wrapper.data-v-43b58b1a {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 16rpx;
+  background: linear-gradient(135deg, #E8F5E9 0%, #F1F8E9 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.08);
+}
+.badge-item:active .badge-icon-wrapper.data-v-43b58b1a {
+  transform: scale(1.05) rotate(5deg);
+  box-shadow: 0 4rpx 12rpx rgba(124, 179, 66, 0.3);
+}
+.badge-icon.data-v-43b58b1a {
+  width: 100rpx;
+  height: 100rpx;
+}
+.badge-locked-icon.data-v-43b58b1a {
+  font-size: 60rpx;
+  opacity: 0.5;
+}
+.badge-info.data-v-43b58b1a {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+.badge-name.data-v-43b58b1a {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #212121;
+  line-height: 1.2;
+  font-size: 36rpx;
+}
+.badge-desc.data-v-43b58b1a {
+  font-size: 24rpx;
+  color: #757575;
+  line-height: 1.5;
+}
+.badge-date.data-v-43b58b1a {
+  font-size: 20rpx;
+  color: #BDBDBD;
+}
+.badge-requirement.data-v-43b58b1a {
+  font-size: 20rpx;
+  color: #FFA726;
+  font-weight: 500;
+}
+.badge-checkmark.data-v-43b58b1a {
+  width: 56rpx;
+  height: 56rpx;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7CB342 0%, #9CCC65 100%);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36rpx;
+  font-weight: 700;
+  flex-shrink: 0;
+  box-shadow: 0 4rpx 12rpx rgba(124, 179, 66, 0.3);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.badge-item:active .badge-checkmark.data-v-43b58b1a {
+  transform: scale(1.1) rotate(15deg);
+}

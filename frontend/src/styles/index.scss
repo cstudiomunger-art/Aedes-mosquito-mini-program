@@ -1,0 +1,13 @@
+/**
+ * 主题系统入口文件
+ * Theme System Entry Point
+ * 
+ * 使用方法 Usage:
+ * @import '@/styles/index.scss';
+ * 或在组件中使用 Or use in components:
+ * @import '@/styles/_variables.scss';
+ * @import '@/styles/_mixins.scss';
+ */
+
+@import './variables';
+@import './mixins';

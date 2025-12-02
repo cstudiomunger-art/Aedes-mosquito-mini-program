@@ -1,0 +1,56 @@
+/**
+ * 全局SCSS样式变量
+ * Global SCSS Style Variables
+ */
+
+/* ==================== 引入新主题系统 Import New Theme System ==================== */
+@use '@/styles/_variables.scss' as *;
+@use '@/styles/_mixins.scss' as *;
+
+/* ==================== 原有uni-app变量（保持向后兼容）Legacy uni-app Variables ==================== */
+
+/* 颜色变量 - 映射到新主题系统 Color Variables - Mapped to New Theme */
+$uni-color-primary: $primary-green;
+$uni-color-success: $success-color;
+$uni-color-warning: $warning-color;
+$uni-color-error: $error-color;
+
+/* 文字颜色 Text Colors */
+$uni-text-color: $text-primary;
+$uni-text-color-grey: $text-secondary;
+$uni-text-color-placeholder: #808080;
+$uni-text-color-disable: $text-disabled;
+
+/* 背景颜色 Background Colors */
+$uni-bg-color: $card-background;
+$uni-bg-color-grey: $background-color;
+$uni-bg-color-hover: #f1f1f1;
+$uni-bg-color-mask: rgba(0, 0, 0, 0.4);
+
+/* 边框颜色 Border Colors */
+$uni-border-color: $divider-color;
+
+/* 字体大小 Font Sizes */
+$uni-font-size-sm: 24rpx;
+$uni-font-size-base: 28rpx;
+$uni-font-size-lg: 32rpx;
+
+/* 间距 Spacing */
+$uni-spacing-row-sm: 10rpx;
+$uni-spacing-row-base: 20rpx;
+$uni-spacing-row-lg: 30rpx;
+
+$uni-spacing-col-sm: 10rpx;
+$uni-spacing-col-base: 20rpx;
+$uni-spacing-col-lg: 30rpx;
+
+/* 圆角 Border Radius */
+$uni-border-radius-sm: $radius-sm;
+$uni-border-radius-base: $radius-md;
+$uni-border-radius-lg: $radius-lg;
+$uni-border-radius-circle: $radius-round;
+
+/* 阴影 Shadows */
+$uni-shadow-sm: $shadow-sm;
+$uni-shadow-base: $shadow-md;
+$uni-shadow-lg: $shadow-lg;

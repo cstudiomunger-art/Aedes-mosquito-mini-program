@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "上报详情",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "page-header": "../../components/PageHeader/PageHeader",
+    "loading": "../../components/Loading/Loading",
+    "error-state": "../../components/ErrorState/ErrorState",
+    "status-badge": "../../components/StatusBadge/StatusBadge"
+  }
+}

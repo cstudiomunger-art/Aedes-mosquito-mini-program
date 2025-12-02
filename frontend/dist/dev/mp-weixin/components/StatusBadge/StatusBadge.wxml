@@ -1,0 +1,1 @@
+<view class="{{['status-badge', 'data-v-4e347214', b]}}"><block wx:if="{{$slots.d}}"><slot></slot></block><block wx:else>{{a}}</block></view>

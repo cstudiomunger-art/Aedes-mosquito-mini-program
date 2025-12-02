@@ -1,0 +1,1 @@
+INSERT INTO achievements (name, icon, description, unlock_condition, points, sort_order, status, created_at, updated_at) VALUES ('First', '1', 'test', 'test', 10, 1, 'active', CURRENT_TIMESTAMP, CURRENT_TIMESTAMP);

@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "完成清理",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "page-header": "../../components/PageHeader/PageHeader"
+  }
+}

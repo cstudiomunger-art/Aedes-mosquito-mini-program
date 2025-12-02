@@ -1,0 +1,237 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "指挥中心",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/household/index",
+      "style": {
+        "navigationBarTitleText": "家庭防线",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/patrol/index",
+      "style": {
+        "navigationBarTitleText": "社区巡逻队",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/patrol/report",
+      "style": {
+        "navigationBarTitleText": "上报孳生地",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/patrol/my-reports",
+      "style": {
+        "navigationBarTitleText": "我的上报",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/patrol/detail",
+      "style": {
+        "navigationBarTitleText": "上报详情",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/patrol/complete",
+      "style": {
+        "navigationBarTitleText": "完成清理",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/article/detail",
+      "style": {
+        "navigationBarTitleText": "文章详情",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/shop/index",
+      "style": {
+        "navigationBarTitleText": "种子商城",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/volunteer/index",
+      "style": {
+        "navigationBarTitleText": "志愿者",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/volunteer/detail",
+      "style": {
+        "navigationBarTitleText": "活动详情",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/volunteer/my-activities",
+      "style": {
+        "navigationBarTitleText": "我的志愿记录",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/event/index",
+      "style": {
+        "navigationBarTitleText": "活动报名",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/event/detail",
+      "style": {
+        "navigationBarTitleText": "活动详情",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/event/my-registrations",
+      "style": {
+        "navigationBarTitleText": "我的报名",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/encyclopedia/index",
+      "style": {
+        "navigationBarTitleText": "伊蚊科普",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/plan/index",
+      "style": {
+        "navigationBarTitleText": "展示台",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "navigationBarTitleText": "我的成就",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/visual-test/index",
+      "style": {
+        "navigationBarTitleText": "视觉一致性测试",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/interaction-test/index",
+      "style": {
+        "navigationBarTitleText": "交互体验测试",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/accessibility-test/index",
+      "style": {
+        "navigationBarTitleText": "可访问性测试",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/profile/achievements",
+      "style": {
+        "navigationBarTitleText": "我的成就",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/profile/stats",
+      "style": {
+        "navigationBarTitleText": "数据统计",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/settings/index",
+      "style": {
+        "navigationBarTitleText": "设置",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/help/index",
+      "style": {
+        "navigationBarTitleText": "帮助与反馈",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/about/index",
+      "style": {
+        "navigationBarTitleText": "关于我们",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "enablePullDownRefresh": false,
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "伊蚊清剿队",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8",
+    "navigationStyle": "custom"
+  },
+  "tabBar": {
+    "color": "#757575",
+    "selectedColor": "#7CB342",
+    "borderStyle": "white",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home-active.png",
+        "text": "指挥中心"
+      },
+      {
+        "pagePath": "pages/plan/index",
+        "iconPath": "static/tabbar/plan.png",
+        "selectedIconPath": "static/tabbar/plan-active.png",
+        "text": "展示台"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "iconPath": "static/tabbar/profile.png",
+        "selectedIconPath": "static/tabbar/profile-active.png",
+        "text": "我的"
+      }
+    ]
+  },
+  "condition": {
+    "current": 0,
+    "list": [
+      {
+        "name": "指挥中心",
+        "path": "pages/index/index",
+        "query": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "伊蚊科普",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "page-header": "../../components/PageHeader/PageHeader",
+    "loading": "../../components/Loading/Loading",
+    "empty-state": "../../components/EmptyState/EmptyState"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "文章详情",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "loading": "../../components/Loading/Loading",
+    "error-state": "../../components/ErrorState/ErrorState"
+  }
+}

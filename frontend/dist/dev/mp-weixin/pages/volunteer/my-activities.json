@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "我的志愿记录",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "page-header": "../../components/PageHeader/PageHeader",
+    "loading": "../../components/Loading/Loading",
+    "empty-state": "../../components/EmptyState/EmptyState",
+    "status-badge": "../../components/StatusBadge/StatusBadge"
+  }
+}

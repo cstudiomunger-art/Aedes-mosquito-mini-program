@@ -1,0 +1,122 @@
+/**
+ * 主题系统 - 全局SCSS变量
+ * Theme System - Global SCSS Variables
+ */
+
+/* ==================== 色彩系统 Color Palette ==================== */
+
+/* 主色调 - 绿色系列 Primary Green Colors */
+$primary-green: #7CB342; // 主要绿色
+$primary-green-light: #9CCC65; // 浅绿色
+$primary-green-dark: #558B2F; // 深绿色
+
+/* 辅助绿色 Secondary Green Colors */
+$secondary-green: #66BB6A;
+$accent-green: #81C784;
+$background-green: #E8F5E9; // 背景浅绿
+
+/* 功能色 Functional Colors */
+$success-color: #4CAF50;
+$warning-color: #FFA726;
+$error-color: #EF5350;
+$info-color: #42A5F5;
+
+/* 状态徽章颜色 Status Badge Colors */
+$badge-success-bg: #E8F5E9;
+$badge-success-text: #2E7D32;
+$badge-warning-bg: #FFF3E0;
+$badge-warning-text: #E65100;
+$badge-info-bg: #E3F2FD;
+$badge-info-text: #1565C0;
+$badge-pending-bg: #FFF9C4;
+$badge-pending-text: #F57F17;
+
+/* 中性色 Neutral Colors */
+$text-primary: #212121;
+$text-secondary: #757575;
+$text-disabled: #BDBDBD;
+$divider-color: #E0E0E0;
+$background-color: #F5F5F5;
+$card-background: #FFFFFF;
+
+/* 渐变色方案 Gradient Colors */
+$gradient-primary: linear-gradient(135deg, #7CB342 0%, #9CCC65 100%);
+$gradient-header: linear-gradient(135deg, #66BB6A 0%, #81C784 100%);
+$gradient-card: linear-gradient(to bottom, #FFFFFF 0%, #F9FFF9 100%);
+
+/* ==================== 字体系统 Typography ==================== */
+
+/* 字体大小 Font Sizes (使用rpx单位适配不同屏幕) */
+$font-size-h1: 48rpx; // 页面主标题
+$font-size-h2: 40rpx; // 区块标题
+$font-size-h3: 36rpx; // 卡片标题
+$font-size-body: 28rpx; // 正文
+$font-size-lg: 32rpx; // 大号文字
+$font-size-small: 24rpx; // 辅助文字
+$font-size-mini: 20rpx; // 提示文字
+
+/* 字重 Font Weights */
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-bold: 700;
+
+/* 行高 Line Heights */
+$line-height-tight: 1.2;
+$line-height-normal: 1.5;
+$line-height-loose: 1.8;
+
+/* ==================== 间距系统 Spacing System ==================== */
+
+/* 基础间距单位 (8px基准) Base Spacing Units */
+$spacing-xs: 8rpx;
+$spacing-sm: 16rpx;
+$spacing-md: 24rpx;
+$spacing-lg: 32rpx;
+$spacing-xl: 48rpx;
+$spacing-xxl: 64rpx;
+
+/* 组件内边距 Component Padding */
+$padding-card: 32rpx;
+$padding-section: 24rpx;
+$padding-button-vertical: 24rpx;
+$padding-button-horizontal: 48rpx;
+
+/* ==================== 圆角系统 Border Radius ==================== */
+
+$radius-sm: 8rpx;
+$radius-md: 12rpx;
+$radius-lg: 16rpx;
+$radius-xl: 24rpx;
+$radius-round: 50%;
+
+/* ==================== 阴影与效果 Shadows & Effects ==================== */
+
+/* 阴影层级 Shadow Levels */
+$shadow-sm: 0 2rpx 8rpx rgba(0, 0, 0, 0.08);
+$shadow-md: 0 4rpx 12rpx rgba(0, 0, 0, 0.1);
+$shadow-lg: 0 8rpx 24rpx rgba(0, 0, 0, 0.12);
+$shadow-xl: 0 12rpx 32rpx rgba(0, 0, 0, 0.15);
+
+/* 特殊阴影 Special Shadows */
+$shadow-green: 0 4rpx 12rpx rgba(124, 179, 66, 0.3);
+$shadow-card: 0 2rpx 12rpx rgba(0, 0, 0, 0.06);
+
+/* ==================== 其他常用变量 Other Common Variables ==================== */
+
+/* 过渡动画时长 Transition Duration */
+$transition-fast: 0.2s;
+$transition-normal: 0.3s;
+$transition-slow: 0.4s;
+
+/* 最小可点击区域 Minimum Touch Target */
+$min-touch-target: 88rpx;
+
+/* Z-index层级 Z-index Levels */
+$z-index-normal: 1;
+$z-index-dropdown: 10;
+$z-index-sticky: 100;
+$z-index-fixed: 1000;
+$z-index-modal-backdrop: 1040;
+$z-index-modal: 1050;
+$z-index-popover: 1060;
+$z-index-tooltip: 1070;

@@ -1,0 +1,1 @@
+<button class="{{['ui-button', 'data-v-ceff2a60', a, b, c]}}" disabled="{{d}}" bindtap="{{e}}"><slot></slot></button>

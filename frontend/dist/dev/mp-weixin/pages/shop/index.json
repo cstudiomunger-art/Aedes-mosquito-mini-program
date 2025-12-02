@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "种子商城",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "page-header": "../../components/PageHeader/PageHeader",
+    "loading": "../../components/Loading/Loading",
+    "empty-state": "../../components/EmptyState/EmptyState"
+  }
+}

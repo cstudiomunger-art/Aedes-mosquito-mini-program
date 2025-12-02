@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "上报孳生地",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "page-header": "../../components/PageHeader/PageHeader"
+  }
+}
